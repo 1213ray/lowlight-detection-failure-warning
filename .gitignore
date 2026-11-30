@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+資料/*
+!資料/README.md
+*.pt
+*.parquet
+*.sqlite
+.ipynb_checkpoints/

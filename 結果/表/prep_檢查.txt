@@ -1,0 +1,55 @@
+影像 7363，物體 23710
+每張物體數 平均 3.22、中位數 2、最大 58
+EXIF 旋轉不是 1: 8
+mode=L: 35
+mode=P: 1
+mode=RGB: 7263
+mode=RGBA: 64
+框超出影像: 16
+物體相對面積分位數 10%:0.0047 25%:0.0121 50%:0.0392 75%:0.1242 90%:0.2940
+影像寬度分位數 10%:446 50%:640 90%:1280
+
+光線 × 分組
+split     test  train   val   All
+light                            
+Ambient    925    716   457  2098
+Low        134     51    56   241
+Object     144    235   119   498
+Screen      28     69    68   165
+Shadow      14     28    14    56
+Single     255    316   191   762
+Strong     538    999   522  2059
+Twilight   174    147    95   416
+Weak       232    298   175   705
+Window     119    141   103   363
+All       2563   3000  1800  7363
+
+光線 × 室內外
+inout     indoor  outdoor   All
+light                          
+Ambient     1163      935  2098
+Low          162       79   241
+Object       230      268   498
+Screen       165        0   165
+Shadow         0       56    56
+Single       342      420   762
+Strong       136     1923  2059
+Twilight       0      416   416
+Weak         261      444   705
+Window       363        0   363
+All         2822     4541  7363
+
+物體類別
+cls
+People       7460
+Car          2927
+Chair        2377
+Cup          1656
+Bottle       1593
+Table        1483
+Boat         1389
+Bicycle      1120
+Motorbike    1072
+Dog          1018
+Cat           909
+Bus           706
